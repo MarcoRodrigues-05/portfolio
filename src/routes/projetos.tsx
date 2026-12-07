@@ -10,7 +10,7 @@ export const Route = createFileRoute("/projetos")({
       {
         name: "description",
         content:
-          "Conheça o e-commerce Jacaré Utilidades, em produção, e os projetos acadêmicos NutriLife e UTrip, de Marco Rodrigues.",
+          "Conheça o e-commerce Jacaré Utilidades, em produção, e os projetos acadêmicos Gestão de Estacionamento, NutriLife e UTrip, de Marco Rodrigues.",
       },
       { property: "og:title", content: "Projetos — Marco Rodrigues" },
       {
@@ -25,12 +25,27 @@ export const Route = createFileRoute("/projetos")({
 
 const academicos = [
   {
+    nome: "Gestão de Estacionamento",
+    area: "Estruturas de dados",
+    status: "Projeto acadêmico",
+    capa: "/projects/estacionamento-mapa.png",
+    alt: "Tela do sistema de estacionamento com mapa 3D e ocupação das vagas",
+    classe: "bg-slate-100",
+    dimensoes: { largura: 1265, altura: 712 },
+    descricao:
+      "Sistema web para controlar vagas, entradas e saídas. Na disciplina de Estruturas de Dados e Análise de Algoritmos, mantivemos os dados em memória, sem banco de dados, para implementar e medir no próprio código o custo de alocar vagas, buscar placas e consultar o histórico.",
+    recursos: ["Mapa 3D de vagas", "Busca por placa e cálculo de cobrança", "Testes com até 1.000 vagas"],
+    tecnologias: ["Java", "Spring Boot", "React", "TypeScript"],
+    repo: "https://github.com/MarcoRodrigues-05/Gestao-Estacionamento-ProjetoAcademico",
+  },
+  {
     nome: "NutriLife",
     area: "Saúde & tecnologia",
     status: "Projeto acadêmico",
     capa: "/projects/nutrilife-logo.png",
     alt: "Marca do NutriLife, com coração e talheres",
     classe: "project-cover-nutrilife",
+    dimensoes: { largura: 1080, altura: 1080 },
     descricao:
       "Aplicativo desenvolvido em parceria com alunos de Nutrição, conectando conhecimentos de saúde e desenvolvimento de software para apoiar a rotina do nutricionista.",
     recursos: ["Gestão de pacientes", "Cálculo de IMC e gasto energético", "Planos alimentares"],
@@ -44,6 +59,7 @@ const academicos = [
     capa: "/projects/utrip-cover.svg",
     alt: "Ilustração de um ônibus universitário conectado a uma rota no mapa",
     classe: "project-cover-utrip",
+    dimensoes: { largura: 800, altura: 450 },
     descricao:
       "Projeto acadêmico de aplicativo móvel para linhas de transporte universitário. A proposta é facilitar a consulta e a seleção de rotas para faculdades de Sete Lagoas.",
     recursos: ["Mapas e localização", "Seleção de rotas", "Cadastro e login"],
@@ -205,12 +221,12 @@ function Projetos() {
                   <img
                     src={p.capa}
                     alt={p.alt}
-                    width={p.nome === "NutriLife" ? 1080 : 800}
-                    height={p.nome === "NutriLife" ? 1080 : 450}
+                    width={p.dimensoes.largura}
+                    height={p.dimensoes.altura}
                     loading="lazy"
                     className="h-full w-full object-cover"
                   />
-                  <span className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-widest text-slate-900/70">
+                  <span className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-widest rounded-sm bg-white/85 px-1.5 py-0.5 text-slate-900">
                     {p.area}
                   </span>
                 </div>
