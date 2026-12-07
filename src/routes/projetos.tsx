@@ -25,20 +25,6 @@ export const Route = createFileRoute("/projetos")({
 
 const academicos = [
   {
-    nome: "Gestão de Estacionamento",
-    area: "Estruturas de dados",
-    status: "Projeto acadêmico",
-    capa: "/projects/estacionamento-mapa.png",
-    alt: "Tela do sistema de estacionamento com mapa 3D e ocupação das vagas",
-    classe: "bg-slate-100",
-    dimensoes: { largura: 1265, altura: 712 },
-    descricao:
-      "Sistema web para controlar vagas, entradas e saídas. Na disciplina de Estruturas de Dados e Análise de Algoritmos, mantivemos os dados em memória, sem banco de dados, para implementar e medir no próprio código o custo de alocar vagas, buscar placas e consultar o histórico.",
-    recursos: ["Mapa 3D de vagas", "Busca por placa e cálculo de cobrança", "Testes com até 1.000 vagas"],
-    tecnologias: ["Java", "Spring Boot", "React", "TypeScript"],
-    repo: "https://github.com/MarcoRodrigues-05/Gestao-Estacionamento-ProjetoAcademico",
-  },
-  {
     nome: "NutriLife",
     area: "Saúde & tecnologia",
     status: "Projeto acadêmico",
@@ -51,6 +37,20 @@ const academicos = [
     recursos: ["Gestão de pacientes", "Cálculo de IMC e gasto energético", "Planos alimentares"],
     tecnologias: ["React Native", "Expo", "TypeScript"],
     repo: "https://github.com/MarcoRodrigues-05/NutriLife-ProjetoUna",
+  },
+  {
+    nome: "Gestão de Estacionamento",
+    area: "Estruturas de dados",
+    status: "Projeto acadêmico",
+    capa: "/projects/estacionamento-mapa.png",
+    alt: "Tela do sistema de estacionamento com mapa 3D e ocupação das vagas",
+    classe: "bg-slate-100",
+    dimensoes: { largura: 1265, altura: 712 },
+    descricao:
+      "Sistema web para controlar vagas, entradas e saídas. Na disciplina de Estruturas de Dados e Análise de Algoritmos, mantivemos os dados em memória, sem banco de dados, para implementar e medir no próprio código o custo de alocar vagas, buscar placas e consultar o histórico.",
+    recursos: ["Mapa 3D de vagas", "Busca por placa e cálculo de cobrança", "Testes com até 1.000 vagas"],
+    tecnologias: ["Java", "Spring Boot", "React", "TypeScript"],
+    repo: "https://github.com/MarcoRodrigues-05/Gestao-Estacionamento-ProjetoAcademico",
   },
   {
     nome: "UTrip",
